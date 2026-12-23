@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "allowPaidRoutes": false,
+  "reservationTokens": 10000,
+  "maxOutputTokens": 1024,
+  "maxInputBytes": 8192,
+  "tenants": [
+    {
+      "id": "example-customer",
+      "subjects": ["00000000-0000-4000-8000-000000000001"],
+      "monthlyTokens": 100000,
+      "dailyRequests": 50,
+      "routes": [
+        {
+          "tier": "free",
+          "target": "auto/coding:free",
+          "enabled": false,
+          "keyEnv": "MG_ROUTE_EXAMPLE_FREE",
+          "operatorVerified": false,
+          "approvedConnections": [],
+          "approvedModels": []
+        },
+        {
+          "tier": "local",
+          "target": "ollama/replace-with-approved-model",
+          "enabled": false,
+          "keyEnv": "MG_ROUTE_EXAMPLE_LOCAL",
+          "operatorVerified": false,
+          "approvedConnections": [],
+          "approvedModels": []
+        },
+        {
+          "tier": "bronze",
+          "target": "replace-with-approved-bronze-combo",
+          "enabled": false,
+          "keyEnv": "MG_ROUTE_EXAMPLE_BRONZE",
+          "operatorVerified": false,
+          "approvedConnections": [],
+          "approvedModels": []
+        },
+        {
+          "tier": "silver",
+          "target": "replace-with-approved-silver-combo",
+          "enabled": false,
+          "keyEnv": "MG_ROUTE_EXAMPLE_SILVER",
+          "operatorVerified": false,
+          "approvedConnections": [],
+          "approvedModels": []
+        },
+        {
+          "tier": "gold",
+          "target": "replace-with-approved-gold-combo",
+          "enabled": false,
+          "keyEnv": "MG_ROUTE_EXAMPLE_GOLD",
+          "operatorVerified": false,
+          "approvedConnections": [],
+          "approvedModels": []
+        }
+      ]
+    }
+  ]
+}

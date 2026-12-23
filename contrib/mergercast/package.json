@@ -1,0 +1,17 @@
+{
+  "name": "mergercast-omniroute-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <27"
+  },
+  "scripts": {
+    "start": "node gateway.mjs",
+    "test": "node --test ../../tests/unit/mergercast-gateway.test.mjs",
+    "plan": "node key-plan.mjs"
+  },
+  "dependencies": {
+    "zod": "4.5.4"
+  }
+}
